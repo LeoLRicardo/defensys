@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1220">
+  <meta name="description" content="Um jogo narrativo sobre segurança digital. Projeto de extensão do IFPR – Campus Pinhais.">
+  <title>Defensys | Chat da Farol</title>
+  <link rel="icon" href="assets/escudo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="conteudo.js"></script>
+  <script defer src="regras.js"></script>
+  <!-- Scripts clássicos em ordem de dependência para abrir o jogo direto pelo arquivo. -->
+  <script defer src="elementos.js"></script>
+  <script defer src="certificado.js"></script>
+  <script defer src="jogo.js"></script>
+</head>
+<body data-stage="farol">
+  <a class="skip" href="#main">Ir para o conteúdo</a>
+  <header class="topbar">
+    <div class="frame top-inner">
+      <button class="brand" id="home" type="button" aria-label="Defensys, reiniciar turno">
+        <img src="assets/escudo.svg" alt="" width="34" height="34">
+        <span>DEFENSYS<small>PROJETO DE EXTENSÃO</small></span>
+      </button>
+      <div class="top-actions">
+        <button class="quiet" id="settings" type="button"><span data-icon="settings"></span><span>Configurações</span></button>
+      </div>
+    </div>
+  </header>
+  <main id="main" class="frame" tabindex="-1">
+    <section class="messenger" aria-label="Chat da Farol">
+      <header class="contact">
+        <img id="contact-avatar" src="assets/tutor.webp" alt="" width="56" height="56">
+        <div class="contact-copy">
+          <h1 id="contact-name">Otávio</h1>
+          <span id="contact-role">Suporte da Farol</span>
+        </div>
+        <div id="chat-status" class="chat-status" aria-label="Progresso do turno"></div>
+      </header>
+      <div id="chat-log" class="chat-log" role="log" aria-label="Mensagens do turno" tabindex="0"></div>
+      <div id="chat-replies" class="chat-replies" aria-label="Suas respostas"></div>
+    </section>
+  </main>
+  <footer class="frame footer">
+    <span>IFPR <span class="subtle-divider">/</span> Campus Pinhais</span>
+    <span>Bacharelado em Ciência da Computação</span>
+    <button id="credits" class="text-button" type="button">Créditos e referências</button>
+  </footer>
+  <dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+  <noscript><p>Ative o JavaScript no navegador para jogar Defensys.</p></noscript>
+</body>
+</html>
